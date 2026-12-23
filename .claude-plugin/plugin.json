@@ -1,0 +1,1 @@
+{ "name": "limits-status", "version": "0.2.1", "description": "Shows rate-limit usage (5h / 7d) as colored bars with time until reset above the prompt", "types": "./types/index.d.ts" }

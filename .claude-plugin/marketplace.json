@@ -1,0 +1,5 @@
+{
+  "name": "limits-status",
+  "owner": { "name": "Yura Filionchik" },
+  "plugins": [{ "name": "limits-status", "source": "./" }]
+}
